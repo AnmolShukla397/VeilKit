@@ -1,0 +1,7 @@
+{
+  "id": "veilkit",
+  "name": "VeilKit",
+  "port": 9901,
+  "description": "VeilKit turns HAR network captures into strict metadata-only copies with URLs headers bodies and custom fields removed",
+  "color": "#b9e9cd"
+}

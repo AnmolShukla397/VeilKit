@@ -1,0 +1,1552 @@
+{
+  "url": "http://localhost:9901",
+  "at": "2026-11-30T17:59:54.643Z",
+  "allow": [
+    "few-pictures"
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "load": "load",
+      "screens": 3,
+      "filled": [
+        0.47,
+        0.74,
+        0.72
+      ],
+      "motion": {
+        "elements": 16,
+        "css": 16,
+        "transitions": 0,
+        "scripted": 0,
+        "videos": 0,
+        "playingVideos": 0
+      },
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "page": {
+          "height": 1990,
+          "screens": 2.2,
+          "words": 203,
+          "img": 0,
+          "video": 0,
+          "canvas": 0,
+          "svg": 1,
+          "sections": 3,
+          "horizontalOverflow": 0,
+          "overflowCulprits": [],
+          "uiFragments": 1,
+          "uiAbuse": false,
+          "realPictures": 0,
+          "videoCount": 0,
+          "uiPictures": 1,
+          "pictureSamples": [],
+          "blendText": 0,
+          "sideScrollers": 0,
+          "brokenImages": [],
+          "emoji": [],
+          "videosNoPoster": 0
+        },
+        "hero": {
+          "text": "Timing stays. Payload goes.",
+          "words": 4,
+          "chars": 27,
+          "lines": 2,
+          "size": 83.5,
+          "vw": 5.8,
+          "font": "League Spartan",
+          "weight": 600,
+          "tracking": -0.04,
+          "leading": 0.94,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.41,
+          "top": 242,
+          "tag": "h1",
+          "kind": "heading"
+        },
+        "h1": {
+          "text": "Timing stays. Payload goes.",
+          "words": 4,
+          "lines": 2,
+          "size": 83.5,
+          "font": "League Spartan"
+        },
+        "headings": [
+          {
+            "text": "Timing stays. Payload goes.",
+            "words": 4,
+            "chars": 27,
+            "lines": 2,
+            "size": 83.5,
+            "vw": 5.8,
+            "font": "League Spartan",
+            "weight": 600,
+            "tracking": -0.04,
+            "leading": 0.94,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.41,
+            "top": 242,
+            "tag": "h1",
+            "kind": "heading"
+          },
+          {
+            "text": "Less to expose. More to inspect.",
+            "words": 6,
+            "chars": 32,
+            "lines": 2,
+            "size": 69.1,
+            "vw": 4.8,
+            "font": "League Spartan",
+            "weight": 600,
+            "tracking": -0.035,
+            "leading": 0.96,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.42,
+            "top": 885,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "A cleaner handoff.",
+            "words": 3,
+            "chars": 18,
+            "lines": 1,
+            "size": 69.1,
+            "vw": 4.8,
+            "font": "League Spartan",
+            "weight": 600,
+            "tracking": -0.035,
+            "leading": 0.96,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.42,
+            "top": 1455,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "VeilKit",
+            "words": 1,
+            "chars": 7,
+            "lines": 1,
+            "size": 158.4,
+            "vw": 11,
+            "font": "League Spartan",
+            "weight": 500,
+            "tracking": -0.06,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.69,
+            "top": 1731,
+            "tag": "strong",
+            "kind": "heading"
+          }
+        ],
+        "headingSummary": {
+          "count": 4,
+          "maxLines": 2,
+          "over2Lines": 0,
+          "statements": 0,
+          "centered": 0,
+          "medianWords": 3,
+          "mixedFontHeadings": 0
+        },
+        "type": {
+          "families": [
+            {
+              "family": "Figtree",
+              "share": 0.85,
+              "mono": false
+            },
+            {
+              "family": "ui-monospace",
+              "share": 0.09,
+              "mono": false
+            },
+            {
+              "family": "League Spartan",
+              "share": 0.06,
+              "mono": false
+            }
+          ],
+          "familyCount": 3,
+          "sizes": [
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            23,
+            69,
+            84,
+            158
+          ],
+          "sizeCount": 10,
+          "notLoaded": [],
+          "body": {
+            "font": "Figtree",
+            "size": 18,
+            "leading": 1.55,
+            "weight": 400,
+            "tracking": 0,
+            "contrast": 12.6
+          },
+          "measureChars": 50,
+          "max": {
+            "size": 158.4,
+            "vw": 11,
+            "font": "League Spartan",
+            "text": "VeilKit"
+          },
+          "monoShare": 0.09,
+          "monoProseShare": 0,
+          "monoFamilies": [
+            "ui-monospace"
+          ],
+          "monoSamples": [],
+          "microLabels": 0,
+          "microLabelShare": 0,
+          "microSamples": [],
+          "upperShare": 0,
+          "centerShare": 0.07,
+          "smallText": 0
+        },
+        "eyebrows": [],
+        "numbered": [],
+        "color": {
+          "bodyBg": "#101111",
+          "bodyBgHsl": {
+            "h": 180,
+            "s": 0.03,
+            "l": 0.06
+          },
+          "dark": true,
+          "sectionBgs": [
+            {
+              "color": "#e8ece6",
+              "top": 815,
+              "hsl": {
+                "h": 100,
+                "s": 0.14,
+                "l": 0.91
+              }
+            },
+            {
+              "color": "#0b0c0b",
+              "top": 1681,
+              "hsl": {
+                "h": 120,
+                "s": 0.04,
+                "l": 0.05
+              }
+            }
+          ],
+          "textColors": [
+            {
+              "color": "#1d2920",
+              "share": 0.38
+            },
+            {
+              "color": "#edf2ee",
+              "share": 0.25
+            },
+            {
+              "color": "#c9d2cc",
+              "share": 0.11
+            },
+            {
+              "color": "#1b2c20",
+              "share": 0.09
+            },
+            {
+              "color": "#a4b1a8",
+              "share": 0.07
+            }
+          ],
+          "button": {
+            "bg": "#edf2ee",
+            "hsl": {
+              "h": 132,
+              "s": 0.16,
+              "l": 0.94
+            },
+            "fg": "#191b1a"
+          },
+          "lowContrast": []
+        },
+        "buttons": {
+          "count": 4,
+          "inHero": 3,
+          "radius": 0,
+          "height": 48,
+          "withShadow": 0,
+          "withGradient": 0,
+          "mono": 0,
+          "upper": 0,
+          "heroLabels": [
+            "Skip to content",
+            "Open the redaction desk \u2197",
+            "Strip the sample \u21e5"
+          ]
+        },
+        "surfaces": {
+          "shadowStatic": 0,
+          "shadowOverlay": 0,
+          "shadowSamples": [],
+          "gradients": 0,
+          "scrims": 0,
+          "gradientSamples": [],
+          "gradientText": 0,
+          "hairlines": 0,
+          "hairlineSamples": [],
+          "outlinedBoxes": 0,
+          "dashed": 0,
+          "blurred": 0,
+          "roundedBoxes": 0,
+          "boxRadius": 0,
+          "squareMedia": 0,
+          "roundedMedia": 0,
+          "mediaRadius": 0,
+          "textShadow": 0,
+          "cardRows": []
+        },
+        "heroMedia": [],
+        "nav": {
+          "links": 1,
+          "fixed": false,
+          "height": 100,
+          "floatingPill": false,
+          "blur": false
+        },
+        "fontsLoaded": [
+          "figtree",
+          "league spartan"
+        ]
+      },
+      "layout": {
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "pageH": 1990,
+        "margins": {
+          "left": 58,
+          "right": 58
+        },
+        "sections": [
+          {
+            "sel": "section.veil-hero",
+            "tag": "section",
+            "top": 100,
+            "height": 715,
+            "words": 76,
+            "media": 0,
+            "middle": 235,
+            "heading": {
+              "text": "Timing stays.",
+              "size": 84,
+              "tag": "h1"
+            },
+            "left": 58,
+            "right": 58,
+            "textLeft": 58,
+            "textRight": 82,
+            "fullBleed": false,
+            "footer": false,
+            "hero": true,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "section#policy.veil-method",
+            "tag": "section",
+            "top": 815,
+            "height": 570,
+            "words": 80,
+            "media": 0,
+            "middle": 273,
+            "heading": {
+              "text": "Less to expose.",
+              "size": 69,
+              "tag": "h2"
+            },
+            "left": 58,
+            "right": 175,
+            "textLeft": 58,
+            "textRight": 175,
+            "fullBleed": false,
+            "footer": false,
+            "hero": false,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "section.veil-closing",
+            "tag": "section",
+            "top": 1385,
+            "height": 296,
+            "words": 30,
+            "media": 0,
+            "middle": 202,
+            "heading": {
+              "text": "A cleaner handoff.",
+              "size": 69,
+              "tag": "h2"
+            },
+            "left": 58,
+            "right": 229,
+            "textLeft": 58,
+            "textRight": 229,
+            "fullBleed": false,
+            "footer": false,
+            "hero": false,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "footer.public-footer",
+            "tag": "footer",
+            "top": 1681,
+            "height": 309,
+            "words": 15,
+            "media": 0,
+            "middle": 647,
+            "heading": {
+              "text": "VeilKit",
+              "size": 158,
+              "tag": "strong"
+            },
+            "left": 58,
+            "right": 58,
+            "textLeft": 58,
+            "textRight": 58,
+            "fullBleed": false,
+            "footer": true,
+            "hero": false,
+            "continues": false,
+            "pinned": false
+          }
+        ],
+        "gaps": [],
+        "h1s": [
+          {
+            "text": "Timing stays. Payload goes.",
+            "size": 84,
+            "top": 242,
+            "firstScreen": true
+          }
+        ],
+        "edgeText": [],
+        "edges": [
+          {
+            "x": 778,
+            "n": 7
+          },
+          {
+            "x": 58,
+            "n": 6
+          }
+        ],
+        "leftBlocks": 13,
+        "bodySize": 18,
+        "stage": false,
+        "explains": true,
+        "slivers": [],
+        "voidShare": 0.11,
+        "voidBox": {
+          "x": 540,
+          "y": 120,
+          "w": 180,
+          "h": 780
+        }
+      },
+      "app": null,
+      "consoleErrors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "load": "load",
+      "screens": 3,
+      "filled": [
+        0.68,
+        0.69,
+        0.77
+      ],
+      "motion": {
+        "elements": 16,
+        "css": 16,
+        "transitions": 0,
+        "scripted": 0,
+        "videos": 0,
+        "playingVideos": 0
+      },
+      "metrics": {
+        "viewport": {
+          "w": 768,
+          "h": 1024
+        },
+        "page": {
+          "height": 2439,
+          "screens": 2.4,
+          "words": 201,
+          "img": 0,
+          "video": 0,
+          "canvas": 0,
+          "svg": 1,
+          "sections": 3,
+          "horizontalOverflow": 0,
+          "overflowCulprits": [],
+          "uiFragments": 1,
+          "uiAbuse": false,
+          "realPictures": 0,
+          "videoCount": 0,
+          "uiPictures": 1,
+          "pictureSamples": [],
+          "blendText": 0,
+          "sideScrollers": 0,
+          "brokenImages": [],
+          "emoji": [],
+          "videosNoPoster": 0
+        },
+        "hero": {
+          "text": "Timing stays. Payload goes.",
+          "words": 4,
+          "chars": 27,
+          "lines": 2,
+          "size": 72,
+          "vw": 9.4,
+          "font": "League Spartan",
+          "weight": 600,
+          "tracking": -0.04,
+          "leading": 0.94,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "center",
+          "widthRatio": 0.92,
+          "top": 112,
+          "tag": "h1",
+          "kind": "heading"
+        },
+        "h1": {
+          "text": "Timing stays. Payload goes.",
+          "words": 4,
+          "lines": 2,
+          "size": 72,
+          "font": "League Spartan"
+        },
+        "headings": [
+          {
+            "text": "Timing stays. Payload goes.",
+            "words": 4,
+            "chars": 27,
+            "lines": 2,
+            "size": 72,
+            "vw": 9.4,
+            "font": "League Spartan",
+            "weight": 600,
+            "tracking": -0.04,
+            "leading": 0.94,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.92,
+            "top": 112,
+            "tag": "h1",
+            "kind": "heading"
+          },
+          {
+            "text": "Less to expose. More to inspect.",
+            "words": 6,
+            "chars": 32,
+            "lines": 2,
+            "size": 40,
+            "vw": 5.2,
+            "font": "League Spartan",
+            "weight": 600,
+            "tracking": -0.035,
+            "leading": 0.96,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.43,
+            "top": 1248,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "A cleaner handoff.",
+            "words": 3,
+            "chars": 18,
+            "lines": 1,
+            "size": 40,
+            "vw": 5.2,
+            "font": "League Spartan",
+            "weight": 600,
+            "tracking": -0.035,
+            "leading": 0.96,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.43,
+            "top": 1901,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "VeilKit",
+            "words": 1,
+            "chars": 7,
+            "lines": 1,
+            "size": 84.5,
+            "vw": 11,
+            "font": "League Spartan",
+            "weight": 500,
+            "tracking": -0.06,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.92,
+            "top": 2195,
+            "tag": "strong",
+            "kind": "heading"
+          }
+        ],
+        "headingSummary": {
+          "count": 4,
+          "maxLines": 2,
+          "over2Lines": 0,
+          "statements": 0,
+          "centered": 0,
+          "medianWords": 3,
+          "mixedFontHeadings": 0
+        },
+        "type": {
+          "families": [
+            {
+              "family": "Figtree",
+              "share": 0.85,
+              "mono": false
+            },
+            {
+              "family": "ui-monospace",
+              "share": 0.09,
+              "mono": false
+            },
+            {
+              "family": "League Spartan",
+              "share": 0.06,
+              "mono": false
+            }
+          ],
+          "familyCount": 3,
+          "sizes": [
+            13,
+            14,
+            16,
+            18,
+            19,
+            22,
+            23,
+            40,
+            72,
+            85
+          ],
+          "sizeCount": 10,
+          "notLoaded": [],
+          "body": {
+            "font": "Figtree",
+            "size": 18,
+            "leading": 1.55,
+            "weight": 400,
+            "tracking": 0,
+            "contrast": 12.6
+          },
+          "measureChars": 74,
+          "max": {
+            "size": 84.5,
+            "vw": 11,
+            "font": "League Spartan",
+            "text": "VeilKit"
+          },
+          "monoShare": 0.09,
+          "monoProseShare": 0,
+          "monoFamilies": [
+            "ui-monospace"
+          ],
+          "monoSamples": [],
+          "microLabels": 0,
+          "microLabelShare": 0,
+          "microSamples": [],
+          "upperShare": 0,
+          "centerShare": 0.07,
+          "smallText": 0
+        },
+        "eyebrows": [],
+        "numbered": [],
+        "color": {
+          "bodyBg": "#101111",
+          "bodyBgHsl": {
+            "h": 180,
+            "s": 0.03,
+            "l": 0.06
+          },
+          "dark": true,
+          "sectionBgs": [
+            {
+              "color": "#e8ece6",
+              "top": 496,
+              "hsl": {
+                "h": 100,
+                "s": 0.14,
+                "l": 0.91
+              }
+            }
+          ],
+          "textColors": [
+            {
+              "color": "#1d2920",
+              "share": 0.38
+            },
+            {
+              "color": "#edf2ee",
+              "share": 0.24
+            },
+            {
+              "color": "#c9d2cc",
+              "share": 0.11
+            },
+            {
+              "color": "#1b2c20",
+              "share": 0.09
+            },
+            {
+              "color": "#a4b1a8",
+              "share": 0.07
+            }
+          ],
+          "button": {
+            "bg": "#edf2ee",
+            "hsl": {
+              "h": 132,
+              "s": 0.16,
+              "l": 0.94
+            },
+            "fg": "#191b1a"
+          },
+          "lowContrast": []
+        },
+        "buttons": {
+          "count": 4,
+          "inHero": 3,
+          "radius": 0,
+          "height": 48,
+          "withShadow": 0,
+          "withGradient": 0,
+          "mono": 0,
+          "upper": 0,
+          "heroLabels": [
+            "Skip to content",
+            "Open the redaction desk \u2197",
+            "Strip the sample \u21e5"
+          ]
+        },
+        "surfaces": {
+          "shadowStatic": 0,
+          "shadowOverlay": 0,
+          "shadowSamples": [],
+          "gradients": 0,
+          "scrims": 0,
+          "gradientSamples": [],
+          "gradientText": 0,
+          "hairlines": 0,
+          "hairlineSamples": [],
+          "outlinedBoxes": 0,
+          "dashed": 0,
+          "blurred": 0,
+          "roundedBoxes": 0,
+          "boxRadius": 0,
+          "squareMedia": 0,
+          "roundedMedia": 0,
+          "mediaRadius": 0,
+          "textShadow": 0,
+          "cardRows": []
+        },
+        "heroMedia": [],
+        "nav": {
+          "links": 0,
+          "fixed": false,
+          "height": 84,
+          "floatingPill": false,
+          "blur": false
+        },
+        "fontsLoaded": [
+          "figtree",
+          "league spartan"
+        ]
+      },
+      "layout": {
+        "viewport": {
+          "w": 768,
+          "h": 1024
+        },
+        "pageH": 2439,
+        "margins": {
+          "left": 31,
+          "right": 31
+        },
+        "sections": [
+          {
+            "sel": "section.veil-hero",
+            "tag": "section",
+            "top": 84,
+            "height": 1094,
+            "words": 76,
+            "media": 0,
+            "middle": 0,
+            "heading": {
+              "text": "Timing stays.",
+              "size": 72,
+              "tag": "h1"
+            },
+            "left": 31,
+            "right": 31,
+            "textLeft": 31,
+            "textRight": 44,
+            "fullBleed": false,
+            "footer": false,
+            "hero": true,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "section#policy.veil-method",
+            "tag": "section",
+            "top": 1178,
+            "height": 653,
+            "words": 80,
+            "media": 0,
+            "middle": 122,
+            "heading": {
+              "text": "Less to expose.",
+              "size": 40,
+              "tag": "h2"
+            },
+            "left": 31,
+            "right": 32,
+            "textLeft": 31,
+            "textRight": 32,
+            "fullBleed": false,
+            "footer": false,
+            "hero": false,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "section.veil-closing",
+            "tag": "section",
+            "top": 1831,
+            "height": 324,
+            "words": 30,
+            "media": 0,
+            "middle": 80,
+            "heading": {
+              "text": "A cleaner handoff.",
+              "size": 40,
+              "tag": "h2"
+            },
+            "left": 31,
+            "right": 48,
+            "textLeft": 31,
+            "textRight": 48,
+            "fullBleed": false,
+            "footer": false,
+            "hero": false,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "footer.public-footer",
+            "tag": "footer",
+            "top": 2155,
+            "height": 284,
+            "words": 15,
+            "media": 0,
+            "middle": 229,
+            "heading": {
+              "text": "VeilKit",
+              "size": 84,
+              "tag": "strong"
+            },
+            "left": 31,
+            "right": 31,
+            "textLeft": 31,
+            "textRight": 31,
+            "fullBleed": false,
+            "footer": true,
+            "hero": false,
+            "continues": false,
+            "pinned": false
+          }
+        ],
+        "gaps": [],
+        "h1s": [
+          {
+            "text": "Timing stays. Payload goes.",
+            "size": 72,
+            "top": 112,
+            "firstScreen": true
+          }
+        ],
+        "edgeText": [],
+        "edges": [
+          {
+            "x": 411,
+            "n": 7
+          },
+          {
+            "x": 31,
+            "n": 6
+          }
+        ],
+        "leftBlocks": 13,
+        "bodySize": 18,
+        "stage": false,
+        "explains": true,
+        "slivers": [],
+        "voidShare": 0,
+        "voidBox": null
+      },
+      "app": null,
+      "consoleErrors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "load": "load",
+      "screens": 3,
+      "filled": [
+        0.67,
+        0.91,
+        0.76
+      ],
+      "motion": {
+        "elements": 16,
+        "css": 16,
+        "transitions": 0,
+        "scripted": 0,
+        "videos": 0,
+        "playingVideos": 0
+      },
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page": {
+          "height": 2319,
+          "screens": 2.7,
+          "words": 201,
+          "img": 0,
+          "video": 0,
+          "canvas": 0,
+          "svg": 1,
+          "sections": 3,
+          "horizontalOverflow": 0,
+          "overflowCulprits": [],
+          "uiFragments": 1,
+          "uiAbuse": false,
+          "realPictures": 0,
+          "videoCount": 0,
+          "uiPictures": 1,
+          "pictureSamples": [],
+          "blendText": 0,
+          "sideScrollers": 0,
+          "brokenImages": [],
+          "emoji": [],
+          "videosNoPoster": 0
+        },
+        "hero": {
+          "text": "Timing stays. Payload goes.",
+          "words": 4,
+          "chars": 27,
+          "lines": 2,
+          "size": 44,
+          "vw": 11.3,
+          "font": "League Spartan",
+          "weight": 600,
+          "tracking": -0.04,
+          "leading": 0.96,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "center",
+          "widthRatio": 0.9,
+          "top": 104,
+          "tag": "h1",
+          "kind": "heading"
+        },
+        "h1": {
+          "text": "Timing stays. Payload goes.",
+          "words": 4,
+          "lines": 2,
+          "size": 44,
+          "font": "League Spartan"
+        },
+        "headings": [
+          {
+            "text": "Timing stays. Payload goes.",
+            "words": 4,
+            "chars": 27,
+            "lines": 2,
+            "size": 44,
+            "vw": 11.3,
+            "font": "League Spartan",
+            "weight": 600,
+            "tracking": -0.04,
+            "leading": 0.96,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 104,
+            "tag": "h1",
+            "kind": "heading"
+          },
+          {
+            "text": "Less to expose. More to inspect.",
+            "words": 6,
+            "chars": 32,
+            "lines": 2,
+            "size": 43,
+            "vw": 11,
+            "font": "League Spartan",
+            "weight": 600,
+            "tracking": -0.035,
+            "leading": 0.96,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 1120,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Rebuild from an allowlist.",
+            "words": 4,
+            "chars": 26,
+            "lines": 1,
+            "size": 22,
+            "vw": 5.6,
+            "font": "Figtree",
+            "weight": 600,
+            "tracking": -0.035,
+            "leading": 1.08,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 1237,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "Keep relative evidence.",
+            "words": 3,
+            "chars": 23,
+            "lines": 1,
+            "size": 22,
+            "vw": 5.6,
+            "font": "Figtree",
+            "weight": 600,
+            "tracking": -0.035,
+            "leading": 1.08,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 1386,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "Review before you share.",
+            "words": 4,
+            "chars": 24,
+            "lines": 1,
+            "size": 22,
+            "vw": 5.6,
+            "font": "Figtree",
+            "weight": 600,
+            "tracking": -0.035,
+            "leading": 1.08,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 1535,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "A cleaner handoff.",
+            "words": 3,
+            "chars": 18,
+            "lines": 1,
+            "size": 43,
+            "vw": 11,
+            "font": "League Spartan",
+            "weight": 600,
+            "tracking": -0.035,
+            "leading": 0.96,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 1745,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "VeilKit",
+            "words": 1,
+            "chars": 7,
+            "lines": 1,
+            "size": 72,
+            "vw": 18.5,
+            "font": "League Spartan",
+            "weight": 500,
+            "tracking": -0.06,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 2087,
+            "tag": "strong",
+            "kind": "heading"
+          }
+        ],
+        "headingSummary": {
+          "count": 7,
+          "maxLines": 2,
+          "over2Lines": 0,
+          "statements": 0,
+          "centered": 0,
+          "medianWords": 4,
+          "mixedFontHeadings": 0
+        },
+        "type": {
+          "families": [
+            {
+              "family": "Figtree",
+              "share": 0.85,
+              "mono": false
+            },
+            {
+              "family": "ui-monospace",
+              "share": 0.09,
+              "mono": false
+            },
+            {
+              "family": "League Spartan",
+              "share": 0.06,
+              "mono": false
+            }
+          ],
+          "familyCount": 3,
+          "sizes": [
+            13,
+            14,
+            16,
+            17,
+            18,
+            22,
+            43,
+            44,
+            72
+          ],
+          "sizeCount": 9,
+          "notLoaded": [],
+          "body": {
+            "font": "Figtree",
+            "size": 17,
+            "leading": 1.55,
+            "weight": 400,
+            "tracking": 0,
+            "contrast": 12.2
+          },
+          "measureChars": 41,
+          "max": {
+            "size": 72,
+            "vw": 18.5,
+            "font": "League Spartan",
+            "text": "VeilKit"
+          },
+          "monoShare": 0.09,
+          "monoProseShare": 0,
+          "monoFamilies": [
+            "ui-monospace"
+          ],
+          "monoSamples": [],
+          "microLabels": 0,
+          "microLabelShare": 0,
+          "microSamples": [],
+          "upperShare": 0,
+          "centerShare": 0.07,
+          "smallText": 0
+        },
+        "eyebrows": [],
+        "numbered": [],
+        "color": {
+          "bodyBg": "#101111",
+          "bodyBgHsl": {
+            "h": 180,
+            "s": 0.03,
+            "l": 0.06
+          },
+          "dark": true,
+          "sectionBgs": [
+            {
+              "color": "#e8ece6",
+              "top": 473,
+              "hsl": {
+                "h": 100,
+                "s": 0.14,
+                "l": 0.91
+              }
+            },
+            {
+              "color": "#0b0c0b",
+              "top": 2047,
+              "hsl": {
+                "h": 120,
+                "s": 0.04,
+                "l": 0.05
+              }
+            }
+          ],
+          "textColors": [
+            {
+              "color": "#1d2920",
+              "share": 0.38
+            },
+            {
+              "color": "#edf2ee",
+              "share": 0.24
+            },
+            {
+              "color": "#c9d2cc",
+              "share": 0.11
+            },
+            {
+              "color": "#1b2c20",
+              "share": 0.09
+            },
+            {
+              "color": "#a4b1a8",
+              "share": 0.07
+            }
+          ],
+          "button": {
+            "bg": "#edf2ee",
+            "hsl": {
+              "h": 132,
+              "s": 0.16,
+              "l": 0.94
+            },
+            "fg": "#191b1a"
+          },
+          "lowContrast": []
+        },
+        "buttons": {
+          "count": 4,
+          "inHero": 2,
+          "radius": 0,
+          "height": 48,
+          "withShadow": 0,
+          "withGradient": 0,
+          "mono": 0,
+          "upper": 0,
+          "heroLabels": [
+            "Skip to content",
+            "Open the redaction desk \u2197"
+          ]
+        },
+        "surfaces": {
+          "shadowStatic": 0,
+          "shadowOverlay": 0,
+          "shadowSamples": [],
+          "gradients": 0,
+          "scrims": 0,
+          "gradientSamples": [],
+          "gradientText": 0,
+          "hairlines": 0,
+          "hairlineSamples": [],
+          "outlinedBoxes": 0,
+          "dashed": 0,
+          "blurred": 0,
+          "roundedBoxes": 0,
+          "boxRadius": 0,
+          "squareMedia": 0,
+          "roundedMedia": 0,
+          "mediaRadius": 0,
+          "textShadow": 0,
+          "cardRows": []
+        },
+        "heroMedia": [],
+        "nav": {
+          "links": 0,
+          "fixed": false,
+          "height": 84,
+          "floatingPill": false,
+          "blur": false
+        },
+        "fontsLoaded": [
+          "figtree",
+          "league spartan"
+        ]
+      },
+      "layout": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "pageH": 2319,
+        "margins": {
+          "left": 20,
+          "right": 20
+        },
+        "sections": [
+          {
+            "sel": "section.veil-hero",
+            "tag": "section",
+            "top": 84,
+            "height": 988,
+            "words": 76,
+            "media": 0,
+            "middle": 0,
+            "heading": {
+              "text": "Timing stays.",
+              "size": 44,
+              "tag": "h1"
+            },
+            "left": 20,
+            "right": 20,
+            "textLeft": 20,
+            "textRight": 35,
+            "fullBleed": false,
+            "footer": false,
+            "hero": true,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "section#policy.veil-method",
+            "tag": "section",
+            "top": 1072,
+            "height": 626,
+            "words": 80,
+            "media": 0,
+            "middle": 0,
+            "heading": {
+              "text": "Less to expose.",
+              "size": 43,
+              "tag": "h2"
+            },
+            "left": 20,
+            "right": 23,
+            "textLeft": 20,
+            "textRight": 23,
+            "fullBleed": false,
+            "footer": false,
+            "hero": false,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "section.veil-closing",
+            "tag": "section",
+            "top": 1697,
+            "height": 350,
+            "words": 30,
+            "media": 0,
+            "middle": 0,
+            "heading": {
+              "text": "A cleaner handoff.",
+              "size": 43,
+              "tag": "h2"
+            },
+            "left": 20,
+            "right": 46,
+            "textLeft": 20,
+            "textRight": 46,
+            "fullBleed": false,
+            "footer": false,
+            "hero": false,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "footer.public-footer",
+            "tag": "footer",
+            "top": 2047,
+            "height": 272,
+            "words": 15,
+            "media": 0,
+            "middle": 0,
+            "heading": {
+              "text": "VeilKit",
+              "size": 72,
+              "tag": "strong"
+            },
+            "left": 20,
+            "right": 20,
+            "textLeft": 20,
+            "textRight": 20,
+            "fullBleed": false,
+            "footer": true,
+            "hero": false,
+            "continues": false,
+            "pinned": false
+          }
+        ],
+        "gaps": [],
+        "h1s": [
+          {
+            "text": "Timing stays. Payload goes.",
+            "size": 44,
+            "top": 104,
+            "firstScreen": true
+          }
+        ],
+        "edgeText": [],
+        "edges": [
+          {
+            "x": 20,
+            "n": 13
+          }
+        ],
+        "leftBlocks": 13,
+        "bodySize": 17,
+        "stage": false,
+        "explains": false,
+        "slivers": [],
+        "voidShare": 0,
+        "voidBox": null
+      },
+      "app": null,
+      "consoleErrors": []
+    }
+  ],
+  "findings": [
+    {
+      "level": "WARN",
+      "id": "font-count",
+      "width": 1440,
+      "message": "3 typefaces in use (Figtree, ui-monospace, League Spartan).",
+      "fix": "Two at most.",
+      "alsoAt": [
+        768,
+        390
+      ]
+    },
+    {
+      "level": "WARN",
+      "id": "size-count",
+      "width": 1440,
+      "message": "10 different font sizes (13, 14, 15, 16, 18, 19, 23, 69, 84, 158).",
+      "fix": "A page needs about five: display, heading, lead, body, small.",
+      "alsoAt": [
+        768
+      ]
+    },
+    {
+      "level": "WARN",
+      "id": "no-footage",
+      "width": 1440,
+      "message": "No video anywhere on the page.",
+      "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+    }
+  ],
+  "images": [
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "fold": "./desktop-fold.jpg",
+      "pages": [
+        "./desktop-page-01.jpg"
+      ],
+      "film": []
+    },
+    {
+      "viewport": "tablet",
+      "width": 768,
+      "fold": "./tablet-fold.jpg",
+      "pages": [
+        "./tablet-page-01.jpg"
+      ],
+      "film": []
+    },
+    {
+      "viewport": "mobile",
+      "width": 390,
+      "fold": "./mobile-fold.jpg",
+      "pages": [
+        "./mobile-page-01.jpg"
+      ],
+      "film": []
+    }
+  ]
+}

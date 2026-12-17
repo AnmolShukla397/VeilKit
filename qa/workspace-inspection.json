@@ -1,0 +1,22 @@
+[
+  {
+    "width": 1440,
+    "findings": []
+  },
+  {
+    "width": 768,
+    "findings": []
+  },
+  {
+    "width": 390,
+    "findings": [
+      {
+        "level": "WARN",
+        "id": "tiny-text",
+        "width": 390,
+        "message": "56% of the text is under 13px.",
+        "fix": "Data and labels read at 13–14px; keep 11–12px for sublines and axis ticks."
+      }
+    ]
+  }
+]
